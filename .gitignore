@@ -1,0 +1,69 @@
+# Unity generated folders (project root)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Ee]xported[Oo]bj/
+
+# IDE and editor local files
+/.vs/
+/.idea/
+/.vscode/
+.consulo/
+*.csproj
+*.sln
+*.slnx
+*.unityproj
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.opendb
+*.VC.db
+*.DotSettings.user
+
+# Unity crash reports and logs
+sysinfo.txt
+*.stackdump
+*.log
+
+# Generated builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Addressables generated content
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Aa]ddressables_Temp*/
+/[Aa]ssets/[Ss]treamingAssets/aa/
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/ServerData/
+
+# Gradle and Android local configuration
+.gradle/
+local.properties
+*.keystore
+*.jks
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Keep Unity source assets, .meta files, Packages and ProjectSettings tracked.
+# Do not ignore *.meta, *.unity, *.prefab or *.asset globally.
+
+CLAUDE.md 
