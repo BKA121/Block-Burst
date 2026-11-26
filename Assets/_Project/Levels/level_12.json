@@ -1,0 +1,28 @@
+{
+  "id": 12,
+  "cols": 7,
+  "rows": 8,
+  "rounds": [
+    {
+      "blocks": [
+        { "id": "M1", "type": "mystery", "x": 2, "y": 3, "w": 3, "h": 3 },
+        { "id": "B1", "type": "normal", "color": "green", "x": 2, "y": 1, "w": 2, "h": 2, "dir": "right" },
+        { "id": "B2", "type": "normal", "color": "yellow", "x": 4, "y": 1, "w": 1, "h": 2, "dir": "down" },
+        { "id": "B3", "type": "normal", "color": "green", "x": 2, "y": 3, "w": 1, "h": 1, "dir": "down", "inside": "M1" },
+        { "id": "B4", "type": "normal", "color": "yellow", "x": 4, "y": 3, "w": 1, "h": 1, "dir": "left", "inside": "M1" },
+        { "id": "B5", "type": "normal", "color": "pink", "x": 2, "y": 4, "w": 1, "h": 1, "dir": "up", "inside": "M1" },
+        { "id": "B6", "type": "normal", "color": "yellow", "x": 3, "y": 4, "w": 1, "h": 1, "dir": "down", "inside": "M1" },
+        { "id": "B7", "type": "normal", "color": "blue", "x": 0, "y": 5, "w": 1, "h": 1, "dir": "right" },
+        { "id": "B8", "type": "normal", "color": "blue", "x": 6, "y": 5, "w": 1, "h": 1, "dir": "left" },
+        { "id": "B9", "type": "normal", "color": "pink", "x": 3, "y": 6, "w": 1, "h": 1, "dir": "left" }
+      ],
+      "columns": [
+        { "boxes": ["yellow", "yellow", "green", "green"] },
+        { "boxes": ["blue", "green", "yellow"] },
+        { "boxes": ["green", "pink", "green"] },
+        { "boxes": ["pink", "blue", "yellow"] }
+      ],
+      "solution": ["B9", "B8", "B6", "B3", "B7"]
+    }
+  ]
+}

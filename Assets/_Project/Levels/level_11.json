@@ -1,0 +1,33 @@
+{
+  "id": 11,
+  "cols": 7,
+  "rows": 8,
+  "tutorial": {
+    "title": "MYSTERY BLOCK",
+    "text": "Blocks are hiding inside this shell.\n\nHit it with another block to open it!",
+    "taps": ["A"],
+    "sample": "mystery"
+  },
+  "rounds": [
+    {
+      "blocks": [
+        { "id": "M", "type": "mystery", "x": 2, "y": 2, "w": 2, "h": 2 },
+        { "id": "H1", "type": "normal", "color": "yellow", "x": 2, "y": 2, "w": 1, "h": 1, "dir": "down", "inside": "M" },
+        { "id": "H2", "type": "normal", "color": "green", "x": 3, "y": 3, "w": 1, "h": 1, "dir": "right", "inside": "M" },
+        { "id": "A", "type": "normal", "color": "pink", "x": 3, "y": 6, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B", "type": "normal", "color": "blue", "x": 6, "y": 3, "w": 1, "h": 1, "dir": "down" },
+        { "id": "C", "type": "normal", "color": "pink", "x": 0, "y": 1, "w": 1, "h": 1, "dir": "right" },
+        { "id": "D", "type": "normal", "color": "green", "x": 5, "y": 1, "w": 1, "h": 1, "dir": "down" },
+        { "id": "E", "type": "normal", "color": "yellow", "x": 0, "y": 5, "w": 1, "h": 1, "dir": "right" },
+        { "id": "F", "type": "normal", "color": "blue", "x": 4, "y": 5, "w": 1, "h": 1, "dir": "down" }
+      ],
+      "columns": [
+        { "boxes": ["pink", "yellow"] },
+        { "boxes": ["green", "blue"] },
+        { "boxes": ["blue", "pink"] },
+        { "boxes": ["yellow", "green"] }
+      ],
+      "solution": ["A", "H2", "C", "E", "H1"]
+    }
+  ]
+}

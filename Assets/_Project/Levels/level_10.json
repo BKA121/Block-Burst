@@ -1,0 +1,38 @@
+{
+  "id": 10,
+  "cols": 7,
+  "rows": 8,
+  "rounds": [
+    {
+      "blocks": [
+        { "id": "B1", "type": "normal", "color": "pink", "x": 0, "y": 0, "w": 2, "h": 1, "dir": "down" },
+        { "id": "B2", "type": "normal", "color": "blue", "x": 5, "y": 0, "w": 2, "h": 1, "dir": "right" },
+        { "id": "B3", "type": "multiplier", "factor": 2, "color": "purple", "x": 0, "y": 1, "w": 1, "h": 1, "dir": "right" },
+        { "id": "B4", "type": "multiplier", "factor": 2, "color": "green", "x": 6, "y": 1, "w": 1, "h": 1, "dir": "left" },
+        { "id": "B5", "type": "frozen", "color": "blue", "x": 0, "y": 2, "w": 1, "h": 2, "dir": "down" },
+        { "id": "B6", "type": "normal", "color": "green", "x": 1, "y": 2, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B7", "type": "normal", "color": "blue", "x": 3, "y": 2, "w": 1, "h": 2, "dir": "left" },
+        { "id": "B8", "type": "normal", "color": "yellow", "x": 5, "y": 2, "w": 1, "h": 1, "dir": "left" },
+        { "id": "B9", "type": "normal", "color": "purple", "x": 6, "y": 2, "w": 1, "h": 2, "dir": "down" },
+        { "id": "B10", "type": "normal", "color": "green", "x": 1, "y": 3, "w": 1, "h": 1, "dir": "right" },
+        { "id": "B11", "type": "normal", "color": "purple", "x": 5, "y": 3, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B12", "type": "normal", "color": "yellow", "x": 0, "y": 4, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B13", "type": "normal", "color": "green", "x": 6, "y": 4, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B14", "type": "normal", "color": "pink", "x": 1, "y": 5, "w": 1, "h": 1, "dir": "right" },
+        { "id": "B15", "type": "normal", "color": "pink", "x": 5, "y": 5, "w": 1, "h": 1, "dir": "left" },
+        { "id": "B16", "type": "frozen", "color": "pink", "x": 1, "y": 6, "w": 1, "h": 1, "dir": "right" },
+        { "id": "B17", "type": "multiplier", "factor": 3, "color": "yellow", "x": 3, "y": 6, "w": 1, "h": 2, "dir": "right" },
+        { "id": "B18", "type": "frozen", "color": "purple", "x": 5, "y": 6, "w": 1, "h": 1, "dir": "left" },
+        { "id": "B19", "type": "normal", "color": "blue", "x": 1, "y": 7, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B20", "type": "normal", "color": "yellow", "x": 5, "y": 7, "w": 1, "h": 1, "dir": "up" }
+      ],
+      "columns": [
+        { "boxes": ["pink", "pink", "yellow", "blue", "pink", "purple", "purple", "blue"] },
+        { "boxes": ["yellow", "yellow", "green", "green", "purple", "green", "blue", "yellow"] },
+        { "boxes": ["blue", "yellow", "blue", "yellow", "pink", "green", "pink", "blue"] },
+        { "boxes": ["purple", "purple", "yellow", "yellow", "green", "purple", "yellow", "blue"] }
+      ],
+      "solution": ["B20", "B14", "B19", "B11", "B17", "B10", "B13", "B8", "B16", "B12", "B2", "B5"]
+    }
+  ]
+}

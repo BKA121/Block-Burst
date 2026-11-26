@@ -1,0 +1,32 @@
+{
+  "id": 3,
+  "cols": 7,
+  "rows": 8,
+  "tutorial": {
+    "title": "MULTIPLIER",
+    "text": "A x2 block releases twice as many balls!\n\n1 cell = 3 balls\n1 cell x2 = 6 balls",
+    "taps": ["A"],
+    "showBallCount": true,
+    "sample": "multiplier"
+  },
+  "rounds": [
+    {
+      "blocks": [
+        { "id": "A", "type": "normal", "color": "yellow", "x": 0, "y": 5, "w": 1, "h": 1, "dir": "right" },
+        { "id": "M", "type": "multiplier", "factor": 2, "color": "blue", "x": 4, "y": 5, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B", "type": "normal", "color": "pink", "x": 4, "y": 1, "w": 1, "h": 1, "dir": "right" },
+        { "id": "C", "type": "normal", "color": "green", "x": 1, "y": 1, "w": 1, "h": 1, "dir": "down" },
+        { "id": "D", "type": "normal", "color": "yellow", "x": 1, "y": 6, "w": 1, "h": 1, "dir": "right" },
+        { "id": "E", "type": "normal", "color": "pink", "x": 6, "y": 3, "w": 1, "h": 1, "dir": "left" },
+        { "id": "F", "type": "normal", "color": "green", "x": 2, "y": 3, "w": 1, "h": 1, "dir": "up" }
+      ],
+      "columns": [
+        { "boxes": ["yellow", "green"] },
+        { "boxes": ["blue", "pink"] },
+        { "boxes": ["pink", "yellow"] },
+        { "boxes": ["blue", "green"] }
+      ],
+      "solution": ["A", "C", "E"]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 19,
+  "cols": 7,
+  "rows": 8,
+  "tutorial": {
+    "title": "JUNK BALLS",
+    "text": "This block also drops grey junk balls.\n\nNo box takes them: they stay on the conveyor and take up space!",
+    "taps": ["J"],
+    "showBallCount": true,
+    "sample": "junk"
+  },
+  "rounds": [
+    {
+      "junkPerBlock": 3,
+      "blocks": [
+        { "id": "J", "type": "junk", "color": "pink", "x": 1, "y": 4, "w": 2, "h": 1, "dir": "right" },
+        { "id": "K", "type": "normal", "color": "green", "x": 5, "y": 4, "w": 1, "h": 1, "dir": "up" },
+        { "id": "L", "type": "normal", "color": "blue", "x": 5, "y": 1, "w": 1, "h": 1, "dir": "left" },
+        { "id": "M", "type": "normal", "color": "yellow", "x": 0, "y": 2, "w": 1, "h": 1, "dir": "down" },
+        { "id": "N", "type": "normal", "color": "green", "x": 0, "y": 6, "w": 1, "h": 1, "dir": "right" },
+        { "id": "P", "type": "normal", "color": "pink", "x": 3, "y": 6, "w": 1, "h": 1, "dir": "right" },
+        { "id": "O", "type": "normal", "color": "blue", "x": 3, "y": 2, "w": 1, "h": 1, "dir": "down" }
+      ],
+      "columns": [
+        { "boxes": ["pink", "blue"] },
+        { "boxes": ["green", "pink"] },
+        { "boxes": ["blue", "green"] },
+        { "boxes": ["yellow"] }
+      ],
+      "solution": ["J", "M", "O"]
+    }
+  ]
+}

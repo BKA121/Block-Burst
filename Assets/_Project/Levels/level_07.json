@@ -1,0 +1,32 @@
+{
+  "id": 7,
+  "cols": 7,
+  "rows": 8,
+  "tutorial": {
+    "title": "FROZEN BLOCK",
+    "text": "A frozen block can't be tapped.\nHit it with another block to crack the ice.\n\nBreak both layers to free it!",
+    "taps": ["A", "B"],
+    "sample": "frozen"
+  },
+  "rounds": [
+    {
+      "blocks": [
+        { "id": "F", "type": "frozen", "color": "blue", "x": 3, "y": 3, "w": 1, "h": 1, "dir": "right" },
+        { "id": "A", "type": "normal", "color": "yellow", "x": 0, "y": 3, "w": 1, "h": 1, "dir": "right" },
+        { "id": "B", "type": "normal", "color": "pink", "x": 3, "y": 6, "w": 1, "h": 1, "dir": "up" },
+        { "id": "G", "type": "normal", "color": "green", "x": 6, "y": 3, "w": 1, "h": 1, "dir": "down" },
+        { "id": "C", "type": "normal", "color": "yellow", "x": 1, "y": 1, "w": 1, "h": 1, "dir": "down" },
+        { "id": "D", "type": "normal", "color": "green", "x": 1, "y": 5, "w": 1, "h": 1, "dir": "right" },
+        { "id": "E", "type": "normal", "color": "pink", "x": 5, "y": 1, "w": 1, "h": 1, "dir": "left" },
+        { "id": "H", "type": "normal", "color": "blue", "x": 5, "y": 6, "w": 1, "h": 1, "dir": "up" }
+      ],
+      "columns": [
+        { "boxes": ["yellow", "green"] },
+        { "boxes": ["pink", "blue"] },
+        { "boxes": ["green", "pink"] },
+        { "boxes": ["blue", "yellow"] }
+      ],
+      "solution": ["A", "B", "E", "F", "H"]
+    }
+  ]
+}

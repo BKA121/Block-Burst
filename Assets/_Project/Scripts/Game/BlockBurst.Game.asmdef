@@ -1,0 +1,10 @@
+{
+    "name": "BlockBurst.Game",
+    "rootNamespace": "BlockBurst.Game",
+    "references": [
+        "BlockBurst.Core",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "autoReferenced": true
+}

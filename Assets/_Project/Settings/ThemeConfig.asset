@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00e909755241ed54bbe12024780eda13, type: 3}
+  m_Name: ThemeConfig
+  m_EditorClassIdentifier: 
+  block: {fileID: 6412951981365897831, guid: 7fb625608ff87604fbcefe84f77404b7, type: 3}
+  ball: {fileID: 1192331771703657878, guid: cd97a8adac3d5bc449a29923c6283a52, type: 3}
+  collectBox: {fileID: 2044492961969553278, guid: c4816822feeb2dd4dab87f19299d1550, type: 3}
+  burstEffect: {fileID: 1557385094487463980, guid: 64ebb12a08c29d54f96ea327a493b621, type: 3}
+  sparkEffect: {fileID: 7355572821590301460, guid: bc1bcfb3f2f12b84f911f7b1af716635, type: 3}
+  impactEffect: {fileID: 3020578326670953751, guid: e70abad0ea0a83c49927229a66495958, type: 3}
+  glowEffect: {fileID: 8484756472341806919, guid: f104221489296f148b656dffe2488d9b, type: 3}
+  tile: {fileID: 8042380166974967023, guid: f1cf5a0ec162db840ab3b2085b425ac3, type: 3}
+  blockMeshes:
+  - {fileID: 4300000, guid: 2264bc8e0f35c5b49a7e1f3e9ecd0465, type: 2}
+  - {fileID: 4300000, guid: efc472483f656e0419349e7da04b02c9, type: 2}
+  - {fileID: 4300000, guid: ac348e51465356644a317005137c160f, type: 2}
+  - {fileID: 4300000, guid: a9e7a2887ec68f14281093dcaeeebc57, type: 2}
+  iceShell: {fileID: 2100000, guid: 2e1e82635f48fd648a400bca6d2651bd, type: 2}
+  iceEffect: {fileID: 4007922307807902836, guid: 844e181d20177e3448542c0fd922c45c, type: 3}
+  iceTint: {r: 0.72, g: 0.92, b: 1, a: 1}
+  mysteryShell: {fileID: 2100000, guid: 4167cef22897e0f48948a962ae9c7e1c, type: 2}
+  shellCracks: {fileID: 2100000, guid: 8a57cbb810b897a4ea8e8cc64e397c38, type: 2}
+  shellTint: {r: 0.66, g: 0.55, b: 1, a: 1}
+  splitEffect: {fileID: 2855786038295210014, guid: 6036dd03f88fedb4bab637c1fc00b7fd, type: 3}
+  smokeEffect: {fileID: 8944562236730840528, guid: 335b44fe57e80544699385fa446b3286, type: 3}
+  colors:
+  - block: {fileID: 2100000, guid: de1854a2784b9294db76b3fc5702db57, type: 2}
+    ball: {fileID: 2100000, guid: 80702165cac72af428f01d7f6cbc8139, type: 2}
+    box: {fileID: 2100000, guid: 53a9aa99ddf656e4c8c2c49114d57e52, type: 2}
+    boxHoles: {fileID: 2100000, guid: 2a6f531a4d2e3634e8231bdc21a5cc6c, type: 2}
+    tint: {r: 1, g: 0.70980394, b: 0.082352914, a: 1}
+  - block: {fileID: 2100000, guid: 4f1e9fd653a19184d9ada7d0c8f75507, type: 2}
+    ball: {fileID: 2100000, guid: b86ab617f8de61e439878acbae322835, type: 2}
+    box: {fileID: 2100000, guid: e835feb86c9086c4aafa8c7091fe7de2, type: 2}
+    boxHoles: {fileID: 2100000, guid: d4a83ce2b046fb9458ad54d2fac11fe7, type: 2}
+    tint: {r: 0.18431368, g: 0.68235296, b: 0.9686274, a: 1}
+  - block: {fileID: 2100000, guid: 09bd18439e6e2f5429a5bc9a384d09e8, type: 2}
+    ball: {fileID: 2100000, guid: 1ab4a599f00e06b4db004f4cbc985344, type: 2}
+    box: {fileID: 2100000, guid: 6a2793ef9983bd94e9f70bcd12180c3c, type: 2}
+    boxHoles: {fileID: 2100000, guid: 21571cd309e6e0245877f480619e14e5, type: 2}
+    tint: {r: 0.97647053, g: 0.40392154, b: 0.78431374, a: 1}
+  - block: {fileID: 2100000, guid: b1b2dab52b569824292794a1a09ac02c, type: 2}
+    ball: {fileID: 2100000, guid: bace82d83199e944a8bde3759339eb0f, type: 2}
+    box: {fileID: 2100000, guid: 00f30b0466035eb4ebb5e168eaf4bbc8, type: 2}
+    boxHoles: {fileID: 2100000, guid: 49efa05c80974874d95e151c31c0191b, type: 2}
+    tint: {r: 0.145098, g: 0.75686276, b: 0.2745098, a: 1}
+  - block: {fileID: 2100000, guid: 0d0310b9de1de91468f9702b5a93fcb1, type: 2}
+    ball: {fileID: 2100000, guid: ee3de911590a5fc45ad3f2e1e3e4005c, type: 2}
+    box: {fileID: 2100000, guid: 0d0310b9de1de91468f9702b5a93fcb1, type: 2}
+    boxHoles: {fileID: 2100000, guid: 0d0310b9de1de91468f9702b5a93fcb1, type: 2}
+    tint: {r: 0.62, g: 0.65, b: 0.73, a: 1}
+  - block: {fileID: 2100000, guid: 37e0783272b21b04fa6adb0e9049e8e4, type: 2}
+    ball: {fileID: 2100000, guid: 24e03abe550c9dd40a49134617f38bbd, type: 2}
+    box: {fileID: 2100000, guid: 10359a58992a1a14cb0218cd75a40a74, type: 2}
+    boxHoles: {fileID: 2100000, guid: 7811aba9087c2394da72f3e124b93ef4, type: 2}
+    tint: {r: 0.62, g: 0.33, b: 0.98, a: 1}
+  - block: {fileID: 2100000, guid: cb32c87197872714299af3a5044d59ef, type: 2}
+    ball: {fileID: 2100000, guid: a8c5474ca27ad0b4b979470f03e24645, type: 2}
+    box: {fileID: 2100000, guid: 9bd32e32ee384924eab662dddd44300d, type: 2}
+    boxHoles: {fileID: 2100000, guid: 8d6f63171897a58479135c745184b94f, type: 2}
+    tint: {r: 1, g: 0.4, b: 0.05, a: 1}
+  buttonSound: {fileID: 8300000, guid: a0739e7333209eb4a9e1f3e0985babd1, type: 3}
+  tapSound: {fileID: 8300000, guid: 8dfde0b9bca939d499cf8cbb00967fc3, type: 3}
+  deniedSound: {fileID: 8300000, guid: 0b2d45314a86c964895c6491f9b4daa3, type: 3}
+  burstSounds:
+  - {fileID: 8300000, guid: 8bca6c44b57268e49aeaba5c2c3a9207, type: 3}
+  - {fileID: 8300000, guid: f21468b873b0ff443aea826fdfb4f881, type: 3}
+  - {fileID: 8300000, guid: c7509cefac7eb0e49a9522f9a50c248c, type: 3}
+  - {fileID: 8300000, guid: f3f57ede5db46bd44aa67089390b01d6, type: 3}
+  beltSounds:
+  - {fileID: 8300000, guid: b8739b93adaad3a4fa90107cd6b0b169, type: 3}
+  - {fileID: 8300000, guid: c3206040fc7bf7d4691bdb6a8a756fda, type: 3}
+  - {fileID: 8300000, guid: c6cb6e6d9a9523b40940720cd6978609, type: 3}
+  arrowSound: {fileID: 8300000, guid: 14648a8e013e764479c94ae616e9c611, type: 3}
+  collectSound: {fileID: 8300000, guid: cf0c7f6663878e646b269dfa3573f586, type: 3}
+  boxSound: {fileID: 8300000, guid: 4b18b932164a59844b8367d05d2ba61d, type: 3}
+  winSound: {fileID: 8300000, guid: 5c6d943bf96181d478e75950625cda2c, type: 3}
+  iceCrackSound: {fileID: 8300000, guid: 95e7a55ea95c540429e28b70d78751a1, type: 3}
+  iceBreakSound: {fileID: 8300000, guid: 11c406fc8feaec4488517dc02084ec5f, type: 3}
+  shellSound: {fileID: 8300000, guid: a84dcd167d83ef449bb5f008ffd791e2, type: 3}
+  revealSound: {fileID: 8300000, guid: 1ba6c8a05b413e6479b74527634c4fa9, type: 3}
+  splitSound: {fileID: 8300000, guid: a4d839bb238e6b144afa51d06dbcff80, type: 3}

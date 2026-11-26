@@ -1,0 +1,7 @@
+{
+    "name": "BlockBurst.Core",
+    "rootNamespace": "BlockBurst.Core",
+    "references": [],
+    "autoReferenced": true,
+    "noEngineReferences": true
+}

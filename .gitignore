@@ -66,4 +66,12 @@ Desktop.ini
 # Keep Unity source assets, .meta files, Packages and ProjectSettings tracked.
 # Do not ignore *.meta, *.unity, *.prefab or *.asset globally.
 
-CLAUDE.md 
+CLAUDE.md
+Docs
+
+# Tài nguyên tham khảo từ game khác: không đưa lên git (bản quyền bên thứ ba)
+/[Aa]ssets/_Imported/
+/[Aa]ssets/_Imported.meta
+
+# Ban sao luu cuc bo (chua tai nguyen tham khao)
+/Backup/

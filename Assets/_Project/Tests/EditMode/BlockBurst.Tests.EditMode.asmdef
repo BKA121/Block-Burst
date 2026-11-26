@@ -1,0 +1,21 @@
+{
+    "name": "BlockBurst.Tests.EditMode",
+    "rootNamespace": "BlockBurst.Tests",
+    "references": [
+        "BlockBurst.Core",
+        "BlockBurst.Game",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ]
+}

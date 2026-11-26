@@ -1,0 +1,74 @@
+{
+  "id": 25,
+  "cols": 7,
+  "rows": 8,
+  "rounds": [
+    {
+      "blocks": [
+        { "id": "M1", "type": "mystery", "x": 3, "y": 4, "w": 2, "h": 2 },
+        { "id": "B1", "type": "normal", "color": "purple", "x": 3, "y": 0, "w": 1, "h": 2, "dir": "down" },
+        { "id": "B2", "type": "normal", "color": "orange", "x": 0, "y": 1, "w": 2, "h": 2, "dir": "right" },
+        { "id": "B3", "type": "normal", "color": "purple", "x": 5, "y": 1, "w": 2, "h": 2, "dir": "left" },
+        { "id": "B4", "type": "frozen", "color": "yellow", "x": 3, "y": 2, "w": 2, "h": 1, "dir": "up" },
+        { "id": "B5", "type": "normal", "color": "pink", "x": 0, "y": 3, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B6", "type": "normal", "color": "yellow", "x": 1, "y": 3, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B7", "type": "split", "color": "green", "x": 3, "y": 3, "w": 2, "h": 1, "pieces": ["left", "right"] },
+        { "id": "B8", "type": "normal", "color": "blue", "x": 5, "y": 3, "w": 1, "h": 1, "dir": "left" },
+        { "id": "B9", "type": "normal", "color": "blue", "x": 6, "y": 3, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B10", "type": "frozen", "color": "green", "x": 1, "y": 4, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B11", "type": "normal", "color": "purple", "x": 3, "y": 4, "w": 1, "h": 1, "dir": "right", "inside": "M1" },
+        { "id": "B12", "type": "normal", "color": "orange", "x": 5, "y": 4, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B13", "type": "normal", "color": "blue", "x": 4, "y": 5, "w": 1, "h": 1, "dir": "up", "inside": "M1" },
+        { "id": "B14", "type": "normal", "color": "yellow", "x": 2, "y": 6, "w": 1, "h": 1, "dir": "left" },
+        { "id": "B15", "type": "split", "color": "yellow", "x": 3, "y": 6, "w": 1, "h": 2, "pieces": ["up", "left"] },
+        { "id": "B16", "type": "normal", "color": "pink", "x": 4, "y": 6, "w": 1, "h": 1, "dir": "right" },
+        { "id": "B17", "type": "normal", "color": "orange", "x": 5, "y": 6, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B18", "type": "multiplier", "factor": 3, "color": "pink", "x": 1, "y": 7, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B19", "type": "multiplier", "factor": 2, "color": "green", "x": 5, "y": 7, "w": 1, "h": 1, "dir": "up" }
+      ],
+      "columns": [
+        { "boxes": ["yellow", "orange", "green", "green", "purple", "pink", "yellow", "yellow"] },
+        { "boxes": ["pink", "orange", "green", "blue", "purple", "pink", "yellow", "yellow"] },
+        { "boxes": ["orange", "purple", "orange", "green", "purple", "pink", "yellow", "blue"] },
+        { "boxes": ["orange", "purple", "orange", "blue", "purple", "pink", "green", "purple"] }
+      ],
+      "solution": ["B6", "B5", "B19", "B16", "B18", "B4", "B10", "B15", "B14", "B13", "B11"]
+    },
+    {
+      "junkPerBlock": 3,
+      "blocks": [
+        { "id": "M1", "type": "mystery", "x": 2, "y": 5, "w": 3, "h": 3 },
+        { "id": "B1", "type": "junk", "color": "orange", "x": 0, "y": 0, "w": 1, "h": 2, "dir": "down" },
+        { "id": "B2", "type": "split", "color": "green", "x": 3, "y": 0, "w": 1, "h": 2, "pieces": ["left", "right"] },
+        { "id": "B3", "type": "normal", "color": "orange", "x": 1, "y": 1, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B4", "type": "normal", "color": "yellow", "x": 2, "y": 1, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B5", "type": "normal", "color": "purple", "x": 4, "y": 1, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B6", "type": "normal", "color": "purple", "x": 5, "y": 1, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B7", "type": "frozen", "color": "blue", "x": 0, "y": 2, "w": 1, "h": 2, "dir": "up" },
+        { "id": "B8", "type": "multiplier", "factor": 2, "color": "yellow", "x": 1, "y": 2, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B9", "type": "split", "color": "green", "x": 2, "y": 2, "w": 2, "h": 1, "pieces": ["up", "down"] },
+        { "id": "B10", "type": "multiplier", "factor": 2, "color": "yellow", "x": 5, "y": 2, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B11", "type": "junk", "color": "green", "x": 6, "y": 2, "w": 1, "h": 2, "dir": "left" },
+        { "id": "B12", "type": "normal", "color": "blue", "x": 1, "y": 3, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B13", "type": "multiplier", "factor": 3, "color": "purple", "x": 3, "y": 3, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B14", "type": "normal", "color": "orange", "x": 5, "y": 3, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B15", "type": "normal", "color": "green", "x": 0, "y": 4, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B16", "type": "junk", "color": "yellow", "x": 2, "y": 4, "w": 2, "h": 1, "dir": "up" },
+        { "id": "B17", "type": "normal", "color": "pink", "x": 6, "y": 4, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B18", "type": "multiplier", "factor": 2, "color": "blue", "x": 2, "y": 5, "w": 1, "h": 1, "dir": "right", "inside": "M1" },
+        { "id": "B19", "type": "frozen", "color": "pink", "x": 4, "y": 5, "w": 1, "h": 1, "dir": "down", "inside": "M1" },
+        { "id": "B20", "type": "normal", "color": "pink", "x": 4, "y": 6, "w": 1, "h": 1, "dir": "up", "inside": "M1" },
+        { "id": "B21", "type": "normal", "color": "pink", "x": 0, "y": 7, "w": 2, "h": 1, "dir": "right" },
+        { "id": "B22", "type": "normal", "color": "purple", "x": 3, "y": 7, "w": 1, "h": 1, "dir": "right", "inside": "M1" },
+        { "id": "B23", "type": "normal", "color": "blue", "x": 5, "y": 7, "w": 2, "h": 1, "dir": "left" }
+      ],
+      "columns": [
+        { "boxes": ["blue", "orange", "purple", "purple", "pink", "purple", "purple", "pink", "blue"] },
+        { "boxes": ["pink", "green", "blue", "green", "green", "blue", "yellow", "purple"] },
+        { "boxes": ["yellow", "yellow", "yellow", "orange", "pink", "orange", "pink", "blue"] },
+        { "boxes": ["blue", "green", "purple", "yellow", "blue", "yellow", "green", "green"] }
+      ],
+      "solution": ["B17", "B8", "B4", "B18", "B20", "B10", "B22", "B11", "B21", "B7", "B15"]
+    }
+  ]
+}

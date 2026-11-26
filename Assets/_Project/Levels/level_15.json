@@ -1,0 +1,31 @@
+{
+  "id": 15,
+  "cols": 7,
+  "rows": 8,
+  "tutorial": {
+    "title": "SPLIT BLOCK",
+    "text": "Tap it or hit it: it splits in two!\n\nBoth pieces move at the same time and start their own combos.",
+    "taps": ["S"],
+    "sample": "split"
+  },
+  "rounds": [
+    {
+      "blocks": [
+        { "id": "S", "type": "split", "color": "blue", "x": 3, "y": 4, "w": 2, "h": 1, "pieces": ["left", "right"] },
+        { "id": "P", "type": "normal", "color": "yellow", "x": 0, "y": 4, "w": 1, "h": 1, "dir": "up" },
+        { "id": "Q", "type": "normal", "color": "pink", "x": 6, "y": 4, "w": 1, "h": 1, "dir": "down" },
+        { "id": "R", "type": "normal", "color": "green", "x": 0, "y": 1, "w": 1, "h": 1, "dir": "right" },
+        { "id": "T", "type": "normal", "color": "yellow", "x": 6, "y": 7, "w": 1, "h": 1, "dir": "left" },
+        { "id": "U", "type": "normal", "color": "pink", "x": 3, "y": 6, "w": 1, "h": 1, "dir": "left" },
+        { "id": "V", "type": "normal", "color": "green", "x": 3, "y": 2, "w": 1, "h": 1, "dir": "down" }
+      ],
+      "columns": [
+        { "boxes": ["blue", "pink"] },
+        { "boxes": ["yellow", "green"] },
+        { "boxes": ["blue", "yellow"] },
+        { "boxes": ["green", "pink"] }
+      ],
+      "solution": ["S", "V"]
+    }
+  ]
+}

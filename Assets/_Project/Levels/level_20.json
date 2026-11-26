@@ -1,0 +1,34 @@
+{
+  "id": 20,
+  "cols": 7,
+  "rows": 8,
+  "rounds": [
+    {
+      "junkPerBlock": 3,
+      "blocks": [
+        { "id": "B1", "type": "normal", "color": "blue", "x": 3, "y": 0, "w": 1, "h": 2, "dir": "left" },
+        { "id": "B2", "type": "normal", "color": "pink", "x": 1, "y": 1, "w": 1, "h": 1, "dir": "right" },
+        { "id": "B3", "type": "normal", "color": "pink", "x": 2, "y": 1, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B4", "type": "normal", "color": "yellow", "x": 4, "y": 1, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B5", "type": "normal", "color": "pink", "x": 5, "y": 1, "w": 1, "h": 1, "dir": "left" },
+        { "id": "B6", "type": "normal", "color": "blue", "x": 1, "y": 2, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B7", "type": "normal", "color": "pink", "x": 3, "y": 2, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B8", "type": "normal", "color": "green", "x": 5, "y": 2, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B9", "type": "normal", "color": "green", "x": 3, "y": 3, "w": 2, "h": 2, "dir": "right" },
+        { "id": "B10", "type": "normal", "color": "green", "x": 0, "y": 4, "w": 2, "h": 1, "dir": "up" },
+        { "id": "B11", "type": "junk", "color": "yellow", "x": 5, "y": 4, "w": 2, "h": 1, "dir": "up" },
+        { "id": "B12", "type": "junk", "color": "blue", "x": 3, "y": 5, "w": 1, "h": 2, "dir": "down" },
+        { "id": "B13", "type": "normal", "color": "yellow", "x": 2, "y": 6, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B14", "type": "normal", "color": "blue", "x": 4, "y": 6, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B15", "type": "junk", "color": "yellow", "x": 2, "y": 7, "w": 2, "h": 1, "dir": "right" }
+      ],
+      "columns": [
+        { "boxes": ["blue", "pink", "pink", "green", "green"] },
+        { "boxes": ["yellow", "yellow", "yellow", "blue", "green"] },
+        { "boxes": ["blue", "yellow", "blue", "pink", "green"] },
+        { "boxes": ["green", "pink", "green", "blue", "green"] }
+      ],
+      "solution": ["B14", "B12", "B8", "B11", "B13", "B2", "B10", "B7"]
+    }
+  ]
+}

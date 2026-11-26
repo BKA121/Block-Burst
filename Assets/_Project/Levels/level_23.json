@@ -1,0 +1,40 @@
+{
+  "id": 23,
+  "cols": 7,
+  "rows": 8,
+  "rounds": [
+    {
+      "blocks": [
+        { "id": "M1", "type": "mystery", "x": 0, "y": 3, "w": 2, "h": 2 },
+        { "id": "M2", "type": "mystery", "x": 2, "y": 4, "w": 3, "h": 3 },
+        { "id": "B1", "type": "normal", "color": "yellow", "x": 1, "y": 0, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B2", "type": "normal", "color": "green", "x": 2, "y": 0, "w": 2, "h": 2, "dir": "left" },
+        { "id": "B3", "type": "split", "color": "yellow", "x": 4, "y": 0, "w": 1, "h": 2, "pieces": ["left", "right"] },
+        { "id": "B4", "type": "normal", "color": "pink", "x": 5, "y": 0, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B5", "type": "normal", "color": "purple", "x": 0, "y": 1, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B6", "type": "normal", "color": "blue", "x": 6, "y": 1, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B7", "type": "split", "color": "pink", "x": 2, "y": 2, "w": 2, "h": 2, "pieces": ["left", "up"] },
+        { "id": "B8", "type": "frozen", "color": "pink", "x": 4, "y": 2, "w": 2, "h": 1, "dir": "left" },
+        { "id": "B9", "type": "frozen", "color": "green", "x": 1, "y": 3, "w": 1, "h": 1, "dir": "down", "inside": "M1" },
+        { "id": "B10", "type": "normal", "color": "pink", "x": 5, "y": 3, "w": 2, "h": 2, "dir": "left" },
+        { "id": "B11", "type": "normal", "color": "blue", "x": 0, "y": 4, "w": 1, "h": 1, "dir": "down", "inside": "M1" },
+        { "id": "B12", "type": "normal", "color": "yellow", "x": 2, "y": 4, "w": 1, "h": 1, "dir": "up", "inside": "M2" },
+        { "id": "B13", "type": "split", "color": "blue", "x": 2, "y": 5, "w": 2, "h": 1, "pieces": ["left", "down"], "inside": "M2" },
+        { "id": "B14", "type": "normal", "color": "purple", "x": 1, "y": 6, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B15", "type": "normal", "color": "green", "x": 2, "y": 6, "w": 1, "h": 1, "dir": "right", "inside": "M2" },
+        { "id": "B16", "type": "normal", "color": "blue", "x": 4, "y": 6, "w": 1, "h": 1, "dir": "right", "inside": "M2" },
+        { "id": "B17", "type": "normal", "color": "green", "x": 5, "y": 6, "w": 1, "h": 1, "dir": "down" },
+        { "id": "B18", "type": "frozen", "color": "purple", "x": 1, "y": 7, "w": 1, "h": 1, "dir": "up" },
+        { "id": "B19", "type": "normal", "color": "yellow", "x": 2, "y": 7, "w": 2, "h": 1, "dir": "left" },
+        { "id": "B20", "type": "normal", "color": "purple", "x": 5, "y": 7, "w": 1, "h": 1, "dir": "up" }
+      ],
+      "columns": [
+        { "boxes": ["yellow", "green", "pink", "pink", "green", "yellow", "pink", "pink", "green"] },
+        { "boxes": ["yellow", "blue", "pink", "green", "purple", "blue", "pink", "pink"] },
+        { "boxes": ["green", "green", "pink", "blue", "yellow", "blue", "pink", "purple"] },
+        { "boxes": ["green", "yellow", "blue", "purple", "purple", "pink", "yellow", "pink"] }
+      ],
+      "solution": ["B3", "B11", "B15", "B5", "B19", "B14", "B13", "B7", "B12", "B4", "B8", "B18", "B9"]
+    }
+  ]
+}

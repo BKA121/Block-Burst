@@ -1,0 +1,31 @@
+{
+  "id": 1,
+  "cols": 7,
+  "rows": 8,
+  "tutorial": {
+    "title": "HOW TO PLAY",
+    "text": "Tap a block to slide it. It bursts into balls at the edge, or hits another block to start a combo.\n\n1 cell = 3 balls\nFill every box to win!",
+    "taps": ["A", "B"],
+    "showBallCount": true,
+    "sample": "balls"
+  },
+  "rounds": [
+    {
+      "blocks": [
+        { "id": "A", "type": "normal", "color": "yellow", "x": 5, "y": 6, "w": 1, "h": 1, "dir": "left" },
+        { "id": "B", "type": "normal", "color": "blue", "x": 1, "y": 3, "w": 1, "h": 1, "dir": "right" },
+        { "id": "C", "type": "normal", "color": "pink", "x": 5, "y": 3, "w": 1, "h": 1, "dir": "down" },
+        { "id": "D", "type": "normal", "color": "green", "x": 3, "y": 0, "w": 1, "h": 2, "dir": "down" },
+        { "id": "E", "type": "normal", "color": "yellow", "x": 0, "y": 1, "w": 2, "h": 1, "dir": "right" },
+        { "id": "F", "type": "normal", "color": "green", "x": 6, "y": 1, "w": 1, "h": 1, "dir": "left" }
+      ],
+      "columns": [
+        { "boxes": ["yellow", "green"] },
+        { "boxes": ["blue", "yellow"] },
+        { "boxes": ["pink", "green"] },
+        { "boxes": ["green", "yellow"] }
+      ],
+      "solution": ["A", "B", "E", "F"]
+    }
+  ]
+}
