@@ -30,6 +30,9 @@ namespace BlockBurst.Core
             for (var i = 0; i < level.rounds.Length; i++)
                 ValidateRound(level, level.rounds[i], "Lượt " + (i + 1) + ": ", config, errors);
             ValidateTutorial(level, errors);
+            if (!string.IsNullOrEmpty(level.difficulty) && level.difficulty != LevelText.Hard
+                                                       && level.difficulty != LevelText.VeryHard)
+                errors.Add("Độ khó không hợp lệ: '" + level.difficulty + "'.");
             return errors;
         }
 

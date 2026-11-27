@@ -7,7 +7,7 @@ using UnityEngine.UI;
 
 namespace BlockBurst.Game.UI
 {
-    /// <summary>Màn Home: level đang tới, nút Play và Settings.</summary>
+    /// <summary>Màn Home: đường level, nút Play vào level đang tới và nút Settings.</summary>
     public sealed class HomeScreen : MonoBehaviour
     {
         [SerializeField] ThemeConfig theme;
@@ -18,7 +18,7 @@ namespace BlockBurst.Game.UI
         [SerializeField] Button settingsButton;
         [SerializeField] Button playButton;
         [SerializeField] TextMeshProUGUI levelText;
-        [SerializeField] TextMeshProUGUI completedText;
+        [SerializeField] HomeLevelMap map;
         [SerializeField] SettingsPopup settings;
         [SerializeField] LevelSelectPopup levels;
 
@@ -35,11 +35,8 @@ namespace BlockBurst.Game.UI
 
             var progress = ProgressStore.Current;
             var level = progress.CurrentLevel(catalog.Ids);
-            var done = 0;
-            foreach (var id in catalog.Ids)
-                if (progress.IsCompleted(id)) done++;
             levelText.text = "Level " + level;
-            completedText.text = "Completed " + done + " / " + LevelCatalog.TotalLevels;
+            map.Show(catalog, progress, level);
 
             void Click() => audioPlayer.Play(theme.buttonSound);
             settingsButton.Bind(Click, () => settings.Show());

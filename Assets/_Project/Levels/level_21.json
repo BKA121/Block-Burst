@@ -2,6 +2,7 @@
   "id": 21,
   "cols": 7,
   "rows": 8,
+  "difficulty": "hard",
   "rounds": [
     {
       "junkPerBlock": 3,

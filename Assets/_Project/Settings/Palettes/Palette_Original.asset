@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9b532c66ec37da4c896fc252351a708, type: 3}
+  m_Name: Palette_Original
+  m_EditorClassIdentifier: 
+  active: 1
+  colors:
+  - block: {fileID: 2100000, guid: 1262203e1bf7a9548832280461ba6f1b, type: 2}
+    ball: {fileID: 2100000, guid: 80702165cac72af428f01d7f6cbc8139, type: 2}
+    box: {fileID: 2100000, guid: 53a9aa99ddf656e4c8c2c49114d57e52, type: 2}
+    boxHoles: {fileID: 2100000, guid: 2a6f531a4d2e3634e8231bdc21a5cc6c, type: 2}
+    tint: {r: 1, g: 0.8117647, b: 0, a: 1}
+  - block: {fileID: 2100000, guid: 09ce0b434b0920b43b6ae9ce3a9763bf, type: 2}
+    ball: {fileID: 2100000, guid: b86ab617f8de61e439878acbae322835, type: 2}
+    box: {fileID: 2100000, guid: e835feb86c9086c4aafa8c7091fe7de2, type: 2}
+    boxHoles: {fileID: 2100000, guid: d4a83ce2b046fb9458ad54d2fac11fe7, type: 2}
+    tint: {r: 0.34433958, g: 0.82298595, b: 1, a: 1}
+  - block: {fileID: 2100000, guid: 363f15ad2c0d04342b1b541f9def3666, type: 2}
+    ball: {fileID: 2100000, guid: 1ab4a599f00e06b4db004f4cbc985344, type: 2}
+    box: {fileID: 2100000, guid: 6a2793ef9983bd94e9f70bcd12180c3c, type: 2}
+    boxHoles: {fileID: 2100000, guid: 21571cd309e6e0245877f480619e14e5, type: 2}
+    tint: {r: 1, g: 0.68396217, b: 0.93483764, a: 1}
+  - block: {fileID: 2100000, guid: 10d1223320f59f24f8495d45c129cce7, type: 2}
+    ball: {fileID: 2100000, guid: bace82d83199e944a8bde3759339eb0f, type: 2}
+    box: {fileID: 2100000, guid: 00f30b0466035eb4ebb5e168eaf4bbc8, type: 2}
+    boxHoles: {fileID: 2100000, guid: 49efa05c80974874d95e151c31c0191b, type: 2}
+    tint: {r: 0.050980374, g: 0.69803923, b: 0.2156862, a: 1}
+  - block: {fileID: 2100000, guid: 0d0310b9de1de91468f9702b5a93fcb1, type: 2}
+    ball: {fileID: 2100000, guid: ee3de911590a5fc45ad3f2e1e3e4005c, type: 2}
+    box: {fileID: 2100000, guid: 0d0310b9de1de91468f9702b5a93fcb1, type: 2}
+    boxHoles: {fileID: 2100000, guid: 0d0310b9de1de91468f9702b5a93fcb1, type: 2}
+    tint: {r: 0.62, g: 0.65, b: 0.73, a: 1}
+  - block: {fileID: 2100000, guid: 2c8d6b3dbcd33574dbcd2adfe090c60e, type: 2}
+    ball: {fileID: 2100000, guid: aa84ab64f1947ef40b547c2b01fb2bd2, type: 2}
+    box: {fileID: 2100000, guid: 0d9a776de68bd0f47bc0f818ae3801df, type: 2}
+    boxHoles: {fileID: 2100000, guid: 31aec1626e65b194aaf12d9edea575ff, type: 2}
+    tint: {r: 0.59173644, g: 0.28875932, b: 0.9716981, a: 1}
+  - block: {fileID: 2100000, guid: 97062cb18311d1540bc1500cefb0115d, type: 2}
+    ball: {fileID: 2100000, guid: fbed9e0d4ca41bc4aaaf653262f29a99, type: 2}
+    box: {fileID: 2100000, guid: 94d44f7180b15374992880a4a4cb04ca, type: 2}
+    boxHoles: {fileID: 2100000, guid: 73edd698e0be0ac40b916b4663bed1c2, type: 2}
+    tint: {r: 1, g: 0.56976867, b: 0, a: 1}
+  materials:
+  - {fileID: 2100000, guid: 0a97df7a8aca12b4780de4fa59e5ade8, type: 2}
+  - {fileID: 2100000, guid: 9bb997e18907e004796e8038917bcd05, type: 2}
+  - {fileID: 2100000, guid: acecda37af13565428c9243b708bed76, type: 2}
+  - {fileID: 2100000, guid: b86ab617f8de61e439878acbae322835, type: 2}
+  - {fileID: 2100000, guid: 6e606267632dd02489e7894581ab5d39, type: 2}
+  - {fileID: 2100000, guid: e835feb86c9086c4aafa8c7091fe7de2, type: 2}
+  - {fileID: 2100000, guid: d4a83ce2b046fb9458ad54d2fac11fe7, type: 2}
+  - {fileID: 2100000, guid: efa4967f8a49f3a479675a7291299932, type: 2}
+  - {fileID: 2100000, guid: bace82d83199e944a8bde3759339eb0f, type: 2}
+  - {fileID: 2100000, guid: 00f30b0466035eb4ebb5e168eaf4bbc8, type: 2}
+  - {fileID: 2100000, guid: 49efa05c80974874d95e151c31c0191b, type: 2}
+  - {fileID: 2100000, guid: 1ab4a599f00e06b4db004f4cbc985344, type: 2}
+  - {fileID: 2100000, guid: 6a2793ef9983bd94e9f70bcd12180c3c, type: 2}
+  - {fileID: 2100000, guid: 21571cd309e6e0245877f480619e14e5, type: 2}
+  - {fileID: 2100000, guid: d49d83542a3810746a6f3d11092214b7, type: 2}
+  - {fileID: 2100000, guid: 0147883620a99bd49864acaa6a429c77, type: 2}
+  - {fileID: 2100000, guid: a3c0c8b0380d342468ce0363a7ee31aa, type: 2}
+  - {fileID: 2100000, guid: c15f567e2f6176f44ba3868e4c3034d7, type: 2}
+  - {fileID: 2100000, guid: 80702165cac72af428f01d7f6cbc8139, type: 2}
+  - {fileID: 2100000, guid: 53a9aa99ddf656e4c8c2c49114d57e52, type: 2}
+  - {fileID: 2100000, guid: 2a6f531a4d2e3634e8231bdc21a5cc6c, type: 2}
+  folder: Assets/_Imported/Palettes/original

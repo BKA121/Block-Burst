@@ -50,6 +50,19 @@ namespace BlockBurst.Game.Views
         [SerializeField] Vector3 frontBox = new Vector3(0f, 1.71f, -0.69f);
         [Tooltip("Mỗi hàng sau cách hàng trước một đoạn này")]
         [SerializeField] Vector3 boxStep = new Vector3(0f, -0.91f, -0.43f);
+        [Tooltip("Thời gian bóng nhảy từ băng chuyền vào lỗ hộp, tính bằng giây")]
+        [SerializeField] float boxFlySeconds = 0.22f;
+        [Tooltip("Thời gian hộp đầy phình lên trước khi biến mất")]
+        [SerializeField] float boxGrowSeconds = 0.12f;
+        [Tooltip("Thời gian hộp co mất sau khi phình")]
+        [SerializeField] float boxShrinkSeconds = 0.06f;
+        [Tooltip("Cỡ lớn nhất khi hộp phình, so với cỡ thường")]
+        [SerializeField] float boxPopScale = 1.2f;
+
+        public float BoxFlySeconds => Mathf.Max(0.01f, boxFlySeconds);
+        public float BoxGrowSeconds => Mathf.Max(0.01f, boxGrowSeconds);
+        public float BoxShrinkSeconds => Mathf.Max(0.01f, boxShrinkSeconds);
+        public float BoxPopScale => boxPopScale;
 
         public int Columns { get; private set; }
         public int Rows { get; private set; }

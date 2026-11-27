@@ -57,6 +57,8 @@ namespace BlockBurst.LevelTools
             var level = new LevelData
             {
                 id = recipe.Id, cols = LayoutBuilder.Columns, rows = LayoutBuilder.Rows,
+                difficulty = recipe.Difficulty == Difficulty.Hard ? LevelText.Hard
+                    : recipe.Difficulty == Difficulty.VeryHard ? LevelText.VeryHard : null,
                 rounds = rounds.Select(c => c.Round).ToArray()
             };
             var rate = rounds[0].WinRate;
@@ -324,7 +326,10 @@ namespace BlockBurst.LevelTools
         {
             var text = new StringBuilder();
             text.Append("{\n  \"id\": ").Append(level.id).Append(",\n  \"cols\": ").Append(level.cols)
-                .Append(",\n  \"rows\": ").Append(level.rows).Append(",\n  \"rounds\": [\n");
+                .Append(",\n  \"rows\": ").Append(level.rows).Append(",\n");
+            if (!string.IsNullOrEmpty(level.difficulty))
+                text.Append("  \"difficulty\": \"").Append(level.difficulty).Append("\",\n");
+            text.Append("  \"rounds\": [\n");
             for (var r = 0; r < level.rounds.Length; r++)
             {
                 var round = level.rounds[r];

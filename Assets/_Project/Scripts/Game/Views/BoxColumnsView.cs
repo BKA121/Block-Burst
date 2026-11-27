@@ -14,9 +14,9 @@ namespace BlockBurst.Game.Views
     public sealed class BoxColumnsView
     {
         const int VisibleDepth = 5;
-        const float FlySeconds = 0.32f;
-        const float LeaveSeconds = 0.35f;
         const float AdvanceEase = 12f;
+        /// <summary>Hộp phình lên thì nhô về phía camera chừng này, để không lún vào nền.</summary>
+        const float PopLift = 0.5f;
         /// <summary>Hộp cách vị trí hàng đầu không quá chừng này thì nhận bóng vào lỗ.</summary>
         const float ArriveDistance = 0.15f;
 
@@ -50,7 +50,7 @@ namespace BlockBurst.Game.Views
         /// <summary>Có quả bóng vừa nằm vào hộp.</summary>
         public event Action BallLanded;
 
-        /// <summary>Một hộp đầy bắt đầu rời đi, tại vị trí này.</summary>
+        /// <summary>Một hộp đầy vừa biến mất, tại vị trí này.</summary>
         public event Action<Vector3> BoxLeft;
 
         public bool IsIdle
@@ -112,7 +112,7 @@ namespace BlockBurst.Game.Views
                     box.transform.localPosition = Vector3.Lerp(box.transform.localPosition, target, ease);
                     var arrived = k == 0 && (box.transform.localPosition - front).sqrMagnitude <
                         ArriveDistance * ArriveDistance;
-                    box.TickBalls(delta, FlySeconds, BallLanded, front, arrived);
+                    box.TickBalls(delta, _layout.BoxFlySeconds, BallLanded, front, arrived);
                     box.TickLid(delta);
                 }
             }
@@ -127,19 +127,35 @@ namespace BlockBurst.Game.Views
             if (column.Full == 0 || (column.Leaving <= 0f && !column.Boxes[0].IsSettled)) return;
 
             var box = column.Boxes[0];
-            if (column.Leaving <= 0f) BoxLeft?.Invoke(box.transform.position);
             column.Leaving += delta;
-            var t = column.Leaving / LeaveSeconds;
-            if (t < 1f)
+            var grow = _layout.BoxGrowSeconds;
+            var shrink = _layout.BoxShrinkSeconds;
+            if (column.Leaving < grow + shrink)
             {
-                box.transform.localPosition = front + new Vector3(0f, 0.9f, -1.5f) * t;
-                var pop = t < 0.4f ? 1f + t * 0.5f : Mathf.Lerp(1.2f, 0f, (t - 0.4f) / 0.6f);
-                box.transform.localScale = Vector3.one * Mathf.Max(0f, pop);
-                box.TickBalls(0f, FlySeconds, null, front, true);
+                float scale, lift;
+                if (column.Leaving < grow)
+                {
+                    // Phình nhanh rồi chậm lại ở đỉnh.
+                    var t = column.Leaving / grow;
+                    lift = t * (2f - t);
+                    scale = Mathf.Lerp(1f, _layout.BoxPopScale, lift);
+                }
+                else
+                {
+                    // Co mỗi lúc một nhanh nên biến mất gọn.
+                    var t = (column.Leaving - grow) / shrink;
+                    lift = 1f;
+                    scale = Mathf.Lerp(_layout.BoxPopScale, 0f, t * t);
+                }
+
+                box.transform.localPosition = front + Vector3.back * (PopLift * lift);
+                box.transform.localScale = Vector3.one * scale;
+                box.TickBalls(0f, _layout.BoxFlySeconds, null, front, true);
                 return;
             }
 
-            // Đã biến mất: giờ hộp sau mới tiến lên và mở nắp.
+            // Đã biến mất: phát hiệu ứng, giờ hộp sau mới tiến lên và mở nắp.
+            BoxLeft?.Invoke(box.transform.position);
             box.ReleaseBalls(_ballPool);
             _pool.Release(box);
             column.Boxes.RemoveAt(0);

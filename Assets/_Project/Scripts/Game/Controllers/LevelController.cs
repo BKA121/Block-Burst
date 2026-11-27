@@ -43,6 +43,7 @@ namespace BlockBurst.Game.Controllers
         [SerializeField] LevelSelectPopup levels;
         [SerializeField] ResultPopup result;
         [SerializeField] TutorialPopup intro;
+        [SerializeField] DangerAlert danger;
 
         readonly SimConfig _config = new SimConfig();
         LevelData _level;
@@ -88,6 +89,8 @@ namespace BlockBurst.Game.Controllers
 
             _tutorial = new TutorialController(_level.tutorial, ProgressStore.Current.IsCompleted(LevelId));
             NewGame();
+            // Cảnh báo chỉ phát khi vào level, chơi lại thì không nháy nữa.
+            danger.Show(_level.difficulty);
             if (_tutorial.HasPopup)
                 intro.Show(_level.tutorial.title, _level.tutorial.text, _level.tutorial.sample);
         }
@@ -168,6 +171,7 @@ namespace BlockBurst.Game.Controllers
             var gameDelta = Mathf.Min(delta * speed, MaxStepMs * 0.001f);
             _view.Tick(gameDelta, _simulation);
             texts.Tick(delta);
+            danger.Tick(unscaled);
             UpdateHand(unscaled);
             UpdateResult(delta);
         }

@@ -13,6 +13,9 @@ namespace BlockBurst.Core
         public int rows = 8;
         public RoundData[] rounds;
 
+        /// <summary>"hard" hoặc "veryhard" thì vào level có cảnh báo; để trống nếu không. Luật chơi không dùng tới.</summary>
+        public string difficulty;
+
         /// <summary>Hướng dẫn của level; để trống nếu không có. Luật chơi không dùng tới.</summary>
         public TutorialData tutorial;
     }
@@ -76,6 +79,9 @@ namespace BlockBurst.Core
 
     public static class LevelText
     {
+        public const string Hard = "hard";
+        public const string VeryHard = "veryhard";
+
         public static bool TryParseKind(string text, out BlockKind kind)
         {
             switch (text)

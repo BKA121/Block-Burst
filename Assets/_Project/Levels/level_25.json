@@ -2,6 +2,7 @@
   "id": 25,
   "cols": 7,
   "rows": 8,
+  "difficulty": "veryhard",
   "rounds": [
     {
       "blocks": [
